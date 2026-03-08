@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data & Large Files (Critical)
+*.xlsx
+*.xls
+*.csv
+*.csv.gz
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# Project Specific Data Folders
+clustering/
+delay*/
+signaling*/
+全量OD处理/
+公交优先道路占比/
+共线*/
+单车车日里程/
+各区公交*/
+客流*/
+平均速度/
+快速路*/
+换乘系数*/
+接驳站点/
+断面客流量/
+满载率/
+班次/
+站点数量*/
+跨区域数量/
+重复客流*/
+非直线系数/
+output/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Agents
+.agents/
+.gemini/
